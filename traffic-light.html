@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animated Traffic Light</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    @keyframes lightCycle {
+      0%, 30% { opacity: 1; }
+      33%, 100% { opacity: 0.2; }
+    }
+
+    .red-light {
+      animation: lightCycle 6s infinite;
+    }
+    .yellow-light {
+      animation: lightCycle 6s infinite 2s;
+    }
+    .green-light {
+      animation: lightCycle 6s infinite 4s;
+    }
+  </style>
+</head>
+<body class="bg-gray-900 flex justify-center items-center h-screen">
+
+  <div class="bg-gray-800 w-32 h-80 rounded-3xl shadow-2xl p-4 flex flex-col justify-between">
+
+    <div class="w-20 h-20 bg-red-600 rounded-full mx-auto shadow-[0_0_35px_10px_rgba(255,0,0,0.7)] red-light"></div>
+
+    <div class="w-20 h-20 bg-yellow-400 rounded-full mx-auto shadow-[0_0_35px_10px_rgba(255,255,0,0.7)] yellow-light"></div>
+
+    <div class="w-20 h-20 bg-green-600 rounded-full mx-auto shadow-[0_0_35px_10px_rgba(0,255,0,0.7)] green-light"></div>
+
+  </div>
+
+</body>
+</html>
